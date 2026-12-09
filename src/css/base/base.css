@@ -14,7 +14,7 @@ body {
   letter-spacing: var(--ls-base);
 
 
-  background-color: var(--surface-secondar);
+  background-color: var(--surface-secondary);
 
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -58,14 +58,27 @@ h3 {
 
 li a {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  /* align-items: center;
+  justify-content: center; */
 
   width: 100%;
   height: 100%;
 }
 
 .accent-title {
+  color: var(--action-primary);
+  transition: color var(--transition);
+}
+
+.title {
+  transition: color var(--transition);
+}
+
+.container:hover .accent-title {
+  color: var(--text-base);
+}
+
+.container:hover .title {
   color: var(--action-primary);
 }
 
@@ -84,6 +97,12 @@ li a {
   white-space: nowrap;
 
   clip-path: inset(100%);
+}
+
+.is-hidden {
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
 }
 
 @media (min-width: 768px) {

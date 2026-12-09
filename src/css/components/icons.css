@@ -1,82 +1,140 @@
 /* ---------------- Header & General Logo ---------------- */
-/* .logo {
-    display: block;
-}
-
 .logo-icon {
-    width: px;
-    height: px;
-    fill: var();
-    transition: fill var(--transition);
+    width: 21px;
+    height: 21px;
 }
 
-.logo:hover .logo-icon,
-.logo:focus .logo-icon {
-    fill: var();
-} */
-
-
-/* ---------------- Burger Menu icon ---------------- */
-/* .burger-icon {
-    width: 24px;
-    height: 24px;
-
-    fill: var();
-    stroke: var();
-
-    transition: fill var(--transition), stroke var(--transition);
+@media screen and (min-width: 1200px) {
+    .logo-icon {
+        width: 24px;
+        height: 24px;
+    }
 }
 
-.burger-menu:hover .burger-icon,
-.burger-menu:focus .burger-icon {
-    fill: var();
-    stroke: var();
-} */
+/* -------- Hero  --------*/
 
+.hero-scroll-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-/* ---------------- Button Close icon ---------------- */
-/* .button-close-icon {
-    fill: none;
-    stroke: var();
-    transition: stroke var(--transition);
+    width: 38px;
+    height: 38px;
+    border-radius: 100%;
+
+    background-color: var(--surface-main);
+
+    transition: background-color var(--transition)
 }
 
-.button-close:hover .button-close-icon,
-.button-close:focus .button-close-icon {
-    stroke: var();
-} */
-
-
-/* ---------------- Button Scroll icon ---------------- */
-/* .button-scroll-icon {
-    fill: var();
-    transition: fill var(--transition), transform var(--transition);
+.hero-scroll-icon {
+    color: var(--action-primary);
+    transition: color var(--transition)
 }
 
-.button-scroll-up .button-scroll-icon {
-    transform: rotate(-90deg);
+.hero-scroll-wrapper:hover .hero-scroll-icon-wrapper,
+.hero-scroll-wrapper:focus .hero-scroll-icon-wrapper {
+    background-color: var(--action-primary);
 }
 
-.button-scroll-down .button-scroll-icon {
-    transform: rotate(90deg);
+.hero-scroll-wrapper:hover .hero-scroll-icon,
+.hero-scroll-wrapper:focus .hero-scroll-icon {
+    color: var(--surface-main)
 }
 
-.button-scroll:hover .button-scroll-icon,
-.button-scroll:focus .button-scroll-icon {
-    fill: var();
-} */
+/* ---------   Benefits  -----------*/
+.benefits-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-/* ---------------- Social icon ---------------- */
-/* .social-icon {
-    fill: var();
-    transition: fill var(--transition);
+    width: 62px;
+    height: 62px;
+    margin-bottom: 22px;
+    border: 1px solid var(--border-icons);
+    border-radius: 100%;
 }
 
-.social-link:hover .social-icon,
-.social-link:focus .social-icon {
-    fill: var();
+/*  ------------- Ingredients  ----------- */
+.ingredients-icon {
+    position: absolute;
+    top: 14px;
+    right: 14px;
 }
 
-@media screen and (min-width: 768px) {}
 
-@media screen and (min-width: 1200px) {} */
+/* ----------------- Footer --------------*/
+
+.footer-social-link {
+    padding: 8px;
+    border: 1px solid var(--surface-glass-effect);
+    border-radius: 10px;
+
+    transition: var(--transition);
+    transition-property: color, border-color;
+}
+
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+    border-color: var(--action-primary);
+    color: var(--action-primary);
+}
+
+
+/* ---------------- Mobile menu ---------------- */
+.mobile-menu-social-link {
+    padding: 8px;
+    border: 1px solid var(--surface-glass-effect);
+    border-radius: 10px;
+
+    transition: var(--transition);
+    transition-property: color, border-color;
+}
+
+.mobile-menu-social-link:hover,
+.mobile-menu-social-link:focus {
+    border-color: var(--action-primary);
+    color: var(--action-primary);
+}
+
+.modal-input-icon {
+    position: absolute;
+    bottom: 14px;
+    left: 18px;
+}
+
+.modal-checkbox-icon {
+    cursor: pointer;
+
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgba(17, 17, 17, 14%);
+    border-radius: 6px;
+
+    color: transparent;
+}
+
+.modal-input-check:checked+.modal-label-check .modal-checkbox-icon {
+    border-color: var(--action-primary);
+    color: var(--surface-main);
+    background-color: var(--action-primary);
+}
+
+.modal-input-check:focus+.modal-label-check .modal-checkbox-icon {
+    outline: var(--action-primary);
+}
+
+@media screen and (min-width: 768px) {
+    .modal-input-icon {
+        bottom: 22px;
+        left: 24px;
+        width: 24px;
+        height: 24px;
+    }
+}

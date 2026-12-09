@@ -1,5 +1,5 @@
 /*------------------- Базовий клас для всіх кнопок -------------------*/
-/* .button {
+.button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -12,9 +12,8 @@
 
     background-color: var(--action-primary);
 
-    transition: color var(--transition),
-        background-color var(--transition),
-        border-color var(--transition),
+    transition: color var(--transition);
+    transition-property: color, background-color, border-color;
 }
 
 .button:hover,
@@ -22,76 +21,130 @@
     border-color: var(--action-primary);
     color: var(--action-primary);
     background-color: var(--action-hover);
-} */
+}
 
 
+/* ------------------------ Reviews ---------------------*/
+.reviews-btn {
+    display: block;
 
+    margin-top: 60px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 12px 28px;
+    border: 1px solid var(--action-primary);
+    border-radius: 100px;
 
+    color: var(--text-base);
 
+    transition: var(--transition);
+    transition-property: background-color, color;
+}
 
+.reviews-btn:hover,
+.reviews-btn:focus {
+    color: var(--surface-secondary);
+    background-color: var(--action-hover);
+}
 
+@media screen and (min-width: 768px) {
+    .reviews-btn {
+        margin-top: 42px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .reviews-btn {
+        margin-top: 90px;
+    }
+}
 
 
 /* ------------------- Кнопка бургер меню ------------------- */
 
-/* @media screen and (min-width: 768px) {
+@media screen and (min-width: 768px) {
     .burger-menu-btn {
         display: none;
     }
-} */
-
+}
 
 /* ------------------- Кнопка закриття (Modal / Menu) ------------------- */
-/* .button-close {
+.mobile-menu-btn-close {
     position: absolute;
+    top: 24px;
+    right: 24px;
 
-    width: 16px;
-    height: 16px;
-    border: none;
+    width: 24px;
+    height: 24px;
 
-    background-color: transparent;
+    transition: color var(--transition);
 }
 
-.button-close:hover {
-    transform: rotate(90deg);
+.mobile-menu-btn-close:hover,
+.mobile-menu-btn-close:focus {
+    color: var(--action-primary);
 }
 
-.mobile-menu-button-close {
-    top: 16px;
-    right: 16px;
-} */
+.modal-button-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
 
+.modal-submit-btn {
+    width: 93px;
+    padding: 12px 28px;
+    border-radius: 100px;
 
+    color: var(--surface-main);
+
+    background-color: var(--action-primary);
+}
+
+@media screen and (min-width: 768px) {
+    .modal-button-close {
+        top: 24px;
+        right: 24px;
+        width: 28px;
+        height: 28px;
+    }
+
+    .modal-submit-btn {
+        width: 118px;
+        padding: 14px 40px;
+    }
+}
 
 
 /* ------------------- Кнопка прокрутки -------------------*/
-/* .button-scroll {
+.button-scroll {
     position: fixed;
-    z-index: 90;
+    z-index: 100;
+    right: 20px;
+    bottom: 20px;
+    transform: rotate(180deg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
     width: 48px;
     height: 48px;
-    border: 2px solid var();
-    border-radius: 50%;
+    border: 2px solid var(--action-primary);
+    border-radius: 100%;
 
-    color: var();
+    color: var(--text-base);
 
     opacity: 0.6;
-    background-color: var();
+    background-color: var(--action-hover);
+
+    transition: var(--transition);
+    transition-property: opacity, color, background-color;
 }
 
 .button-scroll:hover,
 .button-scroll:focus {
-    transform: scale(1.1);
+    color: var(--surface-secondary);
     opacity: 1;
+    background-color: var(--action-primary);
 }
-
-.button-scroll-up {
-    right: 20px;
-    bottom: 80px;
-}
-
-.button-scroll-down {
-    right: 20px;
-    bottom: 20px;
-} */

@@ -1,67 +1,122 @@
-/* .form-field {
-    position: relative;
-    margin-bottom: 20px;
+/*-------------------  Footer  -------------------*/
+.footer-form {
+    display: flex;
+    gap: 8px;
 }
 
-.form-input {
-    width: 100%;
-    padding: 12px 16px;
-    border: 1px solid var();
-    border-radius: 8px;
+.footer-form-input {
+    padding: 12px 24px;
+    border: 1.50px solid var(--surface-glass-effect);
+    border-radius: 30px;
 
-    font-size: var();
+    color: var(--surface-main);
+
+    background-color: transparent;
+    outline: none;
+}
+
+.footer-form-input::placeholder {
+    color: var(--surface-main);
+}
+
+.footer-form-input:focus {
+    border-color: var(--action-primary);
+}
+
+@media screen and (min-width: 768px) {
+    .footer-form-btn {
+        padding: 14px 40px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .footer-form {
+        margin-left: auto;
+    }
+
+    .footer-form-input {
+        min-width: 314px;
+    }
+}
+
+/* ------------------- Modal  ------------------*/
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-input-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modal-form-label {
+    color: var(--text-muted);
+}
+
+.modal-form-input {
+    padding: 10px 44px;
+    border: 1px solid var(--surface-overlay-light);
+    border-radius: 8px;
 
     outline: none;
 
     transition: border-color var(--transition);
 }
 
-.form-input:focus {
-    border-color: var();
+.modal-form-input:focus {
+    border-color: var(--action-primary);
 }
 
-.form-label {
-    pointer-events: none;
-
-    position: absolute;
-    top: 50%;
-    left: 16px;
-    transform: translateY(-50%);
-
-    padding: 0 4px;
-
-    color: var();
-
-    background-color: var();
-
-    transition: all var(--transition);
+.modal-form-texteria {
+    height: 90px;
+    padding: 14px 18px;
+    border: 1px solid var(--surface-overlay-light);
+    border-radius: 8px;
 }
 
-.form-input:focus+.form-label,
-.form-input:not(:placeholder-shown)+.form-label {
-    top: 0;
-    font-size: var();
-    color: var();
+.modal-form-texteria:placeholder-shown {
+    color: var(--element-disabled);
 }
 
-.modal-submit-btn {
-    width: 100%;
-    margin-top: 10px;
-
+.check-wrapper {
+    margin-bottom: 24px;
 }
 
-.policy-text {
-    margin-top: 16px;
-    font-size: 12px;
-    color: var();
-    text-align: center;
+.modal-label-check {
+    display: flex;
+    gap: 12px;
+    align-items: center;
 }
 
-.policy-link {
-    color: var();
-    text-decoration: underline;
+
+
+@media screen and (min-width: 768px) {
+    .modal-form {
+        gap: 18px;
+    }
+
+    .modal-form-label {
+        color: var(--text-muted);
+    }
+
+    .modal-form-input {
+        padding: 22px 62px;
+        border-radius: 12px;
+    }
+
+    .modal-form-texteria {
+        overflow: hidden;
+        overflow-y: auto;
+
+        height: 138px;
+        padding: 22px 24px;
+        border-radius: 12px;
+    }
+
+
 }
-
-@media screen and (min-width: 768px) {}
-
-@media screen and (min-width: 1200px) {} */

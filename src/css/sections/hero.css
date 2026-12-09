@@ -38,48 +38,13 @@
     gap: 14px;
 }
 
-.button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 12px 28px;
-    border: 1px solid transparent;
-    border-radius: 100px;
-
-    color: var(--surface-main);
-
-    background-color: var(--action-primary);
-
-    transition: color var(--transition),
-        background-color var(--transition),
-        border-color var(--transition),
-}
-
-.button:hover,
-.button:focus {
-    border-color: var(--action-primary);
-    color: var(--action-primary);
-    background-color: var(--action-hover);
-}
-
 .hero-action-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 12px 28px;
     border: 1px solid var(--surface-main);
-    border-radius: 100px;
-
-    transition: color var(--transition),
-        background-color var(--transition),
-        border-color var(--transition),
+    background-color: transparent;
 }
 
-.hero-action-link:hover {
-    border-color: var(--action-primary);
-    color: var(--action-primary);
+.hero-action-link:hover,
+.hero-action-link:focus {
     background-color: var(--surface-main);
 }
 
@@ -95,34 +60,7 @@
     transition: color var(--transition)
 }
 
-.hero-scroll-icon-wrapper {
-    display: flex;
-    align-items: center;
-    justify-content: center;
 
-    width: 38px;
-    height: 38px;
-    border-radius: 100%;
-
-    background-color: var(--surface-main);
-
-    transition: background-color var(--transition)
-}
-
-.hero-scroll-icon {
-    color: var(--action-primary);
-    transition: color var(--transition)
-}
-
-.hero-scroll-wrapper:hover .hero-scroll-icon-wrapper,
-.hero-scroll-wrapper:focus .hero-scroll-icon-wrapper {
-    background-color: var(--action-primary);
-}
-
-.hero-scroll-wrapper:hover .hero-scroll-icon,
-.hero-scroll-wrapper:focus .hero-scroll-icon {
-    color: var(--surface-main)
-}
 
 @media (min-resolution: 192dpi) {
     .hero-wrapper {
@@ -150,7 +88,6 @@
     .hero-scroll-wrapper {
         margin-left: auto;
     }
-
 }
 
 @media screen and (min-width: 1200px) {

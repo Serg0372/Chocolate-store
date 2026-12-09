@@ -49,10 +49,10 @@
         <p class="footer-address-title">Contact us</p>
         <ul class="footer-address-list">
           <li class="footer-address-item">
-            <a class="footer-address link" href="tel:+380684439426">+380 (68) 443-94-26</a>
+            <a class="footer-address-link" href="tel:+380684439426">+380 (68) 443-94-26</a>
           </li>
           <li class="footer-address-item">
-            <a class="footer-address link" href="mailto:simplychoc@gmail.com"
+            <a class="footer-address-link" href="mailto:simplychoc@gmail.com"
               >simplychoc@gmail.com
             </a>
           </li>
@@ -75,7 +75,13 @@
       </nav>
       <form class="footer-form">
         <label class="footer-form-label">
-          <input class="footer-form-input" type="email" placeholder="Enter your email" />
+          <input
+            class="footer-form-input"
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            pattern="^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+            title="Введіть коректний email" />
         </label>
         <button class="btn footer-form-btn" type="submit">Subscribe</button>
       </form>

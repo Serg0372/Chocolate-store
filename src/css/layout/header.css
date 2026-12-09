@@ -1,15 +1,16 @@
 .header {
     position: sticky;
-    z-index: 1000;
+    z-index: 999;
     top: 0;
     left: 0;
+
+    border-bottom: 1px solid var(--surface-overlay-light);
 
     background-color: var(--surface-main);
 }
 
 .header-container {
     display: flex;
-    /* justify-content: space-between; */
     padding-top: 18px;
     padding-bottom: 18px;
 }
@@ -40,11 +41,6 @@
 
 .logo-accent {
     font-style: italic;
-}
-
-.logo-icon {
-    width: 21px;
-    height: 21px;
 }
 
 .nav {
@@ -127,7 +123,9 @@
         padding: 8px;
         border: 1px solid var(--surface-overlay-light);
         border-radius: 10px;
-        transition: color var(--transition), border-color var(--transition);
+
+        transition: var(--transition);
+        transition-property: color, border-color;
     }
 
     .social-link:hover,
@@ -136,9 +134,6 @@
         color: var(--action-primary);
     }
 
-    .burger-menu-btn {
-        display: none;
-    }
 }
 
 @media screen and (min-width: 1200px) {
@@ -148,11 +143,6 @@
 
     .logo {
         gap: 4px;
-    }
-
-    .logo-icon {
-        width: 24px;
-        height: 24px;
     }
 
     .nav {
