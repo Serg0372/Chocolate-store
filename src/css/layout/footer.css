@@ -22,7 +22,17 @@
     font-size: var(--fs-hero);
     font-weight: var(--fw-medium);
     line-height: var(--lh-hero);
+    transition: color var(--transition);
 }
+
+.footer:hover .footer-text {
+    color: var(--action-primary);
+}
+
+.footer:hover .accent-title {
+    color: var(--surface-main);
+}
+
 
 .footer-social-title,
 .footer-address-title {

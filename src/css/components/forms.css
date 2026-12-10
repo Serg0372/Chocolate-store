@@ -27,6 +27,11 @@
     .footer-form-btn {
         padding: 14px 40px;
     }
+
+    .footer-form-input {
+        padding: 14px 24px;
+
+    }
 }
 
 @media screen and (min-width: 1200px) {

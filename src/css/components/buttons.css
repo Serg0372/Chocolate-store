@@ -24,6 +24,12 @@
 }
 
 
+@media screen and (min-width: 1200px) {
+    .button {
+        padding: 14px 40px;
+    }
+}
+
 /* ------------------------ Reviews ---------------------*/
 .reviews-btn {
     display: block;
