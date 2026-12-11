@@ -1,10 +1,5 @@
 <div class="backdrop is-hidden" data-modal>
-  <div
-    class="modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-title"
-    aria-describedby="modal-description">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <button
       class="button-close modal-button-close js-close-modal"
       type="button"
@@ -14,8 +9,8 @@
       </svg>
     </button>
 
-    <p class="modal-text title">
-      Leave a reaview about <span class="accent-title">our chocolate</span>
+    <p class="modal-text title" id="modal-title">
+      Leave a review about <span class="accent-title">our chocolate</span>
     </p>
 
     <form class="modal-form">
@@ -26,12 +21,17 @@
           type="text"
           name="user-name"
           id="user-name"
+          pattern="[a-zA-Zа-яА-ЯіІїЇєЄґҐʼ’ \-]+"
+          title="Only letters"
           placeholder=" "
           autocomplete="name"
           required />
 
         <svg class="modal-input-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
           <use href="/icons/sprite.svg#user"></use>
+        </svg>
+        <svg class="modal-form-icon" width="18" height="18" aria-hidden="true">
+          <use href="/icons/sprite.svg#error"></use>
         </svg>
       </div>
 
@@ -43,11 +43,15 @@
           name="user-email"
           id="user-email"
           placeholder=" "
+          title="Please enter a valid email address"
           autocomplete="email"
           required />
 
         <svg class="modal-input-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
           <use href="/icons/sprite.svg#email"></use>
+        </svg>
+        <svg class="modal-form-icon" width="18" height="18" aria-hidden="true">
+          <use href="/icons/sprite.svg#error"></use>
         </svg>
       </div>
       <div class="modal-input-wrapper"
@@ -58,11 +62,16 @@
           name="user-tel"
           id="user-tel"
           placeholder=" "
+          pattern="\+380\d{9}"
+          title="+380XXXXXXXXX"
           autocomplete="tel"
           required />
 
         <svg class="modal-input-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
           <use href="/icons/sprite.svg#phone"></use>
+        </svg>
+        <svg class="modal-form-icon" width="18" height="18" aria-hidden="true">
+          <use href="/icons/sprite.svg#error"></use>
         </svg>
       </div>
       <div class="modal-input-wrapper">

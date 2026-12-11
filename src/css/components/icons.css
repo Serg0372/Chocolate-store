@@ -82,6 +82,24 @@
 }
 
 
+.footer-form-icon {
+    pointer-events: none;
+
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+
+    opacity: 0;
+
+    transition: opacity var(--transition);
+}
+
+.footer-form-label:has(.footer-form-input:user-invalid:not(:focus)) .footer-form-icon {
+    opacity: 1;
+}
+
+
 /* ---------------- Mobile menu ---------------- */
 .mobile-menu-social-link {
     padding: 8px;
@@ -98,10 +116,35 @@
     color: var(--action-primary);
 }
 
-.modal-input-icon {
+.modal-input-icon,
+.modal-form-icon {
+    pointer-events: none;
     position: absolute;
     bottom: 14px;
+    transition: color var(--transition), opacity var(--transition);
+}
+
+.modal-input-icon {
     left: 18px;
+    color: var(--text-muted);
+}
+
+.modal-form-wrapper:focus-within .modal-input-icon {
+    color: var(--action-primary);
+}
+
+.modal-form-icon {
+    right: 18px;
+    color: var(--status-error);
+    opacity: 0;
+}
+
+.modal-input-wrapper:has(.modal-form-input:user-invalid:not(:focus)) .modal-input-icon {
+    color: var(--status-error);
+}
+
+.modal-input-wrapper:has(.modal-form-input:user-invalid:not(:focus)) .modal-form-icon {
+    opacity: 1;
 }
 
 .modal-checkbox-icon {
@@ -126,15 +169,26 @@
     background-color: var(--action-primary);
 }
 
-.modal-input-check:focus+.modal-label-check .modal-checkbox-icon {
-    outline: var(--action-primary);
+.modal-input-check:focus-visible+.modal-label-check .modal-checkbox-icon {
+    outline: 2px solid var(--action-primary);
+    outline-offset: 2px;
 }
 
 @media screen and (min-width: 768px) {
+
+    .modal-input-icon,
+    .modal-form-icon {
+        width: 24px;
+        height: 24px;
+    }
+
     .modal-input-icon {
         bottom: 22px;
         left: 24px;
-        width: 24px;
-        height: 24px;
+    }
+
+    .modal-form-icon {
+        right: 24px;
+        bottom: 20px;
     }
 }

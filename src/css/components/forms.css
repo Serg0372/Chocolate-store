@@ -4,8 +4,12 @@
     gap: 8px;
 }
 
+.footer-form-label {
+    position: relative;
+}
+
 .footer-form-input {
-    padding: 12px 24px;
+    padding: 12px 44px 12px 24px;
     border: 1.50px solid var(--surface-glass-effect);
     border-radius: 30px;
 
@@ -13,6 +17,9 @@
 
     background-color: transparent;
     outline: none;
+
+    transition: var(--transition);
+    transition-property: border-color, opacity;
 }
 
 .footer-form-input::placeholder {
@@ -23,14 +30,19 @@
     border-color: var(--action-primary);
 }
 
+.footer-form-input:user-invalid:not(:focus) {
+    border-color: var(--status-error);
+}
+
+
+
 @media screen and (min-width: 768px) {
     .footer-form-btn {
         padding: 14px 40px;
     }
 
     .footer-form-input {
-        padding: 14px 24px;
-
+        padding: 14px 44px 14px 24px;
     }
 }
 
@@ -54,9 +66,13 @@
 
 .modal-input-wrapper {
     position: relative;
+
     display: flex;
     flex-direction: column;
     gap: 8px;
+
+    transition: var(--transition);
+    transition-property: border-color, opacity;
 }
 
 .modal-form-label {
@@ -70,11 +86,16 @@
 
     outline: none;
 
-    transition: border-color var(--transition);
+    transition: var(--transition);
+    transition-property: border-color, color;
 }
 
 .modal-form-input:focus {
     border-color: var(--action-primary);
+}
+
+.modal-form-input:user-invalid:not(:focus) {
+    border-color: var(--status-error);
 }
 
 .modal-form-texteria {
