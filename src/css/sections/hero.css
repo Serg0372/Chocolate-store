@@ -17,9 +17,9 @@
     background-image:
         var(--gradient-hero),
         image-set(url("/src/img/hero/hero-bg.webp") type("image/webp") 1x,
-            url("/src/img/hero/hero-bg@2x.webp") type("image/webp") 2x,
-            url("/src/img/hero/hero-bg.jpg") type("image/jpeg") 1x,
-            url("/src/img/hero/hero-bg@2x.jpg") type("image/jpeg") 2x);
+            url("/src/img/hero/hero-bg@2x.webp") type("image/webp") 2x);
+    /* url("/src/img/hero/hero-bg.jpg") type("image/jpeg") 1x,
+            url("/src/img/hero/hero-bg@2x.jpg") type("image/jpeg") 2x); */
     background-repeat: no-repeat;
     background-position: 67% center;
     background-size: cover;
