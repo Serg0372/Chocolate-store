@@ -3,11 +3,22 @@
     <h2 class="title made-title">How it&#39;s <span class="accent-title">made</span>?</h2>
     <div class="made-content-wrapper">
       <div class="made-img-box">
-        <img
-          class="img made-img"
-          srcset="/src/img/made/image.jpg 1x, /src/img/made/image@2x.jpg 2x"
-          src="/src/img/made/image.jpg"
-          alt="Chef pouring melted liquid chocolate into a metal bowl" />
+        <picture>
+          <source
+            type="image/webp"
+            srcset="/src/img/made/image.webp 1x, /src/img/made/image@2x.webp 2x"
+            sizes="(min-width: 1200px) 600px, (min-width: 768px) 614px, 100vw" />
+          <img
+            class="img made-img"
+            srcset="/src/img/made/image.jpg 1x, /src/img/made/image@2x.jpg 2x"
+            sizes="(min-width: 1200px) 600px, (min-width: 768px) 614px, 100vw"
+            src="/src/img/made/image.jpg"
+            alt="Chef pouring melted liquid chocolate into a metal bowl"
+            width="600"
+            height="400"
+            loading="lazy"
+            decoding="async" />
+        </picture>
       </div>
       <div class="made-text-box">
         <h3 class="made-text-title"

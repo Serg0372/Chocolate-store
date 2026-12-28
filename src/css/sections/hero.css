@@ -14,12 +14,16 @@
     color: var(--surface-main);
 
     background-color: var(--element-disabled);
-    background-image: var(--gradient-hero), url("/src/img/hero/hero-bg.jpg");
+    background-image:
+        var(--gradient-hero),
+        image-set(url("/src/img/hero/hero-bg.webp") type("image/webp") 1x,
+            url("/src/img/hero/hero-bg@2x.webp") type("image/webp") 2x,
+            url("/src/img/hero/hero-bg.jpg") type("image/jpeg") 1x,
+            url("/src/img/hero/hero-bg@2x.jpg") type("image/jpeg") 2x);
     background-repeat: no-repeat;
     background-position: 67% center;
     background-size: cover;
 }
-
 
 .hero-title {
     max-width: 484px;
@@ -57,17 +61,8 @@
     display: flex;
     gap: 14px;
     align-items: center;
-    transition: color var(--transition)
+    transition: color var(--transition);
 }
-
-
-
-@media (min-resolution: 192dpi) {
-    .hero-wrapper {
-        background-image: var(--gradient-hero), url("/src/img/hero/hero-bg@2x.jpg");
-    }
-}
-
 
 @media screen and (min-width: 768px) {
     .hero-wrapper {
@@ -91,7 +86,6 @@
 }
 
 @media screen and (min-width: 1200px) {
-
     .hero {
         padding-bottom: 80px;
     }
