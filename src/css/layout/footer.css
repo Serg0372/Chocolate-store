@@ -45,24 +45,35 @@
     gap: 14px;
 }
 
-.footer-address-list {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
 .footer-address-item {
     font-style: normal;
 }
 
+.footer-address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
 .footer-address-link {
+    position: relative;
+
     display: inline-flex;
     align-items: center;
 
-    min-height: 44px;
-    padding-block: 10px;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: -0.02em;
 
     transition: color var(--transition);
+}
+
+@media (pointer: coarse) {
+    .footer-address-link::after {
+        content: "";
+        position: absolute;
+        inset: -4px -2px;
+    }
 }
 
 .footer-address-link:hover,
@@ -176,6 +187,6 @@
     }
 
     .footer-bottom {
-        width: 100%
+        width: 100%;
     }
 }
