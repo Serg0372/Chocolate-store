@@ -56,6 +56,12 @@
 }
 
 .footer-address-link {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding-block: 10px;
+
     transition: color var(--transition);
 }
 

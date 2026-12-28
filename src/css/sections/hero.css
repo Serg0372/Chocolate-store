@@ -16,10 +16,7 @@
     background-color: var(--element-disabled);
     background-image:
         var(--gradient-hero),
-        image-set(url("/src/img/hero/hero-bg.webp") type("image/webp") 1x,
-            url("/src/img/hero/hero-bg@2x.webp") type("image/webp") 2x);
-    /* url("/src/img/hero/hero-bg.jpg") type("image/jpeg") 1x,
-            url("/src/img/hero/hero-bg@2x.jpg") type("image/jpeg") 2x); */
+        image-set(url("/src/img/hero/hero-bg.webp") type("image/webp") 1x);
     background-repeat: no-repeat;
     background-position: 67% center;
     background-size: cover;
@@ -68,9 +65,15 @@
     .hero-wrapper {
         height: 820px;
         padding: 0 40px 40px;
+
+        background-image:
+            var(--gradient-hero),
+            image-set(url("/src/img/hero/hero-bg.webp") type("image/webp") 1x,
+                url("/src/img/hero/hero-bg@2x.webp") type("image/webp") 2x);
         background-position: 65% center;
         background-size: auto 115%;
     }
+
 
     .button {
         padding: 14px 40px;
