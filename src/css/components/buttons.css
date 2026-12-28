@@ -49,7 +49,7 @@
 
 .reviews-btn:hover,
 .reviews-btn:focus {
-    color: var(--surface-secondary);
+    color: var(--surface-contrast);
     background-color: var(--action-hover);
 }
 
