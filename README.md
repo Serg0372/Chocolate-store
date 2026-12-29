@@ -1,46 +1,76 @@
-# 🍫 Simply Chocolate
+# Simply Chocolate
 
-Адаптивний лендінг для бренду шоколаду ручної роботи з доставкою по Україні, реалізований у підході
-**Mobile First** із модульною структурою HTML-паршалів і CSS-файлів.
+Адаптивний лендінг для бренду шоколаду ручної роботи з доставкою по Україні, реалізований у підході Mobile First із модульною структурою HTML-паршалів і CSS-файлів.
 
----
+**Live Demo:** [https://serg0372.github.io/Chocolate-store/](https://serg0372.github.io/Chocolate-store/)
 
-## 🎯 Ключові цілі
+## PageSpeed Insights
 
-- **Mobile First підхід:** коректне відображення від `320px` на смартфонах із плавним масштабуванням
-  на планшети (`768px`) та десктопи (`1200px`).
-- **Модульна архітектура:** розбиття розмітки на незалежні HTML-паршали (`partials/global`,
-  `partials/sections`) та стилів — на базові правила, компоненти, лейаут і секції.
-- **Єдина система дизайну:** централізоване керування кольорами, типографікою, тінями, градієнтами
-  та переходами через CSS-змінні (`:root`).
-- **Доступність (A11y) і чистота коду:** семантична розмітка, `aria`-атрибути, `:focus-visible`,
-  підтримка `prefers-reduced-motion`, а також контроль якості через `Stylelint` і `Prettier`.
+| Метрика | Мобільний | Комп'ютер |
+| :--- | :---: | :---: |
+| Ефективність | 99 | 100 |
+| Доступність | 96 | 96 |
+| Оптимальні методи | 100 | 100 |
+| SEO | 100 | 100 |
+| Агентний вебперегляд | 2/2 | 2/2 |
 
----
+## Стек
 
-## 🛠 Технологічний стек
+- **HTML5** — семантична розмітка, `<load>`-паршали (`vite-plugin-html-inject`), ARIA-атрибути
+- **CSS3** — Mobile First (320px / 768px / 1200px), Flexbox, CSS Custom Properties (`:root`), `calc()`, `modern-normalize`
+- **PostCSS & Vite** — `postcss-sort-media-queries`, `vite-plugin-full-reload`, збірка в `dist/`
+- **Графіка та шрифти** — SVG-спрайт, `srcset` (1x, 2x) і `@media (min-resolution: 192dpi)`, локальний шрифт Montserrat (`.woff2`, `font-display: swap`)
+- **Якість коду** — Stylelint (`stylelint-config-clean-order`), Prettier
 
-- **HTML5** — семантична розмітка, `<load>`-паршали через `vite-plugin-html-inject` та доступність.
-- **CSS3** — Flexbox, CSS-змінні (`variables.css`), `calc()`, медіазапити (`@media`),
-  `modern-normalize`.
-- **PostCSS** — автоматичне сортування медіазапитів у режимі `mobile-first`
-  (`postcss-sort-media-queries`).
-- **Vite** — швидка локальна розробка, автооновлення сторінок (`vite-plugin-full-reload`) та
-  оптимізована збірка в `dist`.
-- **SVG Sprite** — єдиний спрайт іконок для UI, соцмереж і навігації.
-- **Stylelint & Prettier** — перевірка CSS (зокрема порядок властивостей через
-  `stylelint-config-clean-order`) та єдине форматування коду.
+## Особливості реалізації
 
----
+- Секції: Hero, Benefits, Ingredients (інтерактивні оверлеї-описи), How it's made, Our products (каталог із `<data>`), Top sellers, Reviews, Footer.
+- Доступність і UX: `:focus-visible`, `prefers-reduced-motion`, мобільне меню, модальне вікно відгуку, кнопка прокрутки вгору та форма підписки.
 
-## 🚀 Технічні особливості
+## Структура проєкту
 
-- **Багатосекційна структура:** Hero, Benefits, Ingredients (з інтерактивними оверлеями-описами),
-  How it's made, Our products (каталог із `<data>`), Top sellers, Reviews та Footer.
-- **Retina-підтримка:** використання `srcset` (`1x`, `2x`) у `<img>` та
-  `@media (min-resolution: 192dpi)` для фонового зображення в Hero.
-- **Шрифти та типографіка:** підключення гарнітури `Montserrat` у форматі `.woff2`
-  (`font-display: swap`) та плавний скрол із урахуванням `prefers-reduced-motion`.
-- **Навігація та UI-елементи:** шапка з ховер-підкресленням, адаптивні сітки під різні брейкпоінти,
-  фіксована кнопка прокрутки вгору, мобільне меню, модальне вікно відгуку та форма підписки у
-  футері.
+```text
+src/
+├── css/
+│   ├── base/
+│   │   ├── base.css
+│   │   ├── fonts.css
+│   │   ├── reset.css
+│   │   └── variables.css
+│   ├── components/
+│   │   ├── buttons.css
+│   │   ├── forms.css
+│   │   ├── icons.css
+│   │   ├── img.css
+│   │   ├── mobile-menu.css
+│   │   ├── modal.css
+│   │   └── overlay.css
+│   ├── layout/
+│   │   ├── footer.css
+│   │   └── header.css
+│   ├── sections/
+│   │   ├── benefits-section.css
+│   │   ├── hero.css
+│   │   ├── ingredients-section.css
+│   │   ├── made-section.css
+│   │   ├── product-section.css
+│   │   ├── reviews-section.css
+│   │   └── sellers-section.css
+│   └── styles.css
+├── img/
+├── js/
+└── partials/
+    ├── global/
+    │   ├── button-scroll.html
+    │   ├── footer.html
+    │   ├── header.html
+    │   ├── mobile-menu.html
+    │   └── modal.html
+    └── sections/
+        ├── benefits-section.html
+        ├── hero.html
+        ├── ingredients-section.html
+        ├── made-section.html
+        ├── product-section.html
+        ├── reviews-section.html
+        └── sellers-section.html
