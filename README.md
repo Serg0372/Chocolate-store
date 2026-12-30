@@ -4,6 +4,9 @@
 
 **Live Demo:** [https://serg0372.github.io/Chocolate-store/](https://serg0372.github.io/Chocolate-store/)
 
+## Дизайн
+**Макет:** [Simply Chocolate](https://www.figma.com/design/FvSZtpzjXOlYsf04gHuXK8/x-%E2%9C%85-Done--Simply-Chocolate--Version-1.0---Copy-?node-id=609-1205&p=f&t=xuJ8rbAZPRo1spGf-0)
+
 ## PageSpeed Insights
 
 | Метрика | Мобільний | Комп'ютер |
